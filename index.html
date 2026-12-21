@@ -229,10 +229,10 @@ a{color:inherit}
 </div>
 </section>
 <section class="section" id="installation">
-<div class="section-heading reveal"><span class="section-number">01</span><div><h2>Get Started</h2><p>Initialize the Gen2 library from its current source. All examples use the returned Gen2 object.</p></div></div>
+<div class="section-heading reveal"><span class="section-number">01</span><div><h2>Get Started</h2><p>Initialize the Gen2 library with the protected Key Forge loader. All examples use the returned Gen2 object.</p></div></div>
 <div class="code-card reveal">
-<div class="code-head"><span>Loadstring</span><button class="copy-btn" data-target="loaderCode">Copy</button></div>
-<pre id="loaderCode"><code>local Gen2 = loadstring(game:HttpGet("https://raw.githubusercontent.com/tankuch701-aoo/DarkXGen2/refs/heads/main/DarkyX_Gen2.lua"))()</code></pre>
+<div class="code-head"><span>Protected Loadstring</span><button class="copy-btn" data-target="loaderCode">Copy</button></div>
+<pre id="loaderCode"><code>local Gen2 = loadstring(game:HttpGet("https://darkyx-key-forge.lovable.app/e33121019137488a889e9b9f423c70c3"))()</code></pre>
 </div>
 <div class="callout"><strong>Initialize once.</strong><span>Load Gen2 once, then create your window and left-side or right-side tabs from the returned library object.</span></div>
 </section>
@@ -817,7 +817,7 @@ FloatingToggle:ResetPosition()</code></pre></div>
 <div class="section-heading reveal"><span class="section-number">16</span><div><h2>Full Example</h2><p>A complete Gen2 example using the full window configuration, both tab sides, and the documented element patterns.</p></div></div>
 <div class="code-card large-code reveal">
 <div class="code-head"><span>DarkyX Gen2 Hub — complete example</span><button class="copy-btn" data-target="fullCode">Copy all</button></div>
-<pre id="fullCode"><code>local Gen2 = loadstring(game:HttpGet("https://raw.githubusercontent.com/tankuch701-aoo/DarkXGen2/refs/heads/main/DarkyX_Gen2.lua"))()
+<pre id="fullCode"><code>local Gen2 = loadstring(game:HttpGet("https://darkyx-key-forge.lovable.app/e33121019137488a889e9b9f423c70c3"))()
 
 local window = Gen2:CreateWindow({
     Title = "DarkyX Hub",
